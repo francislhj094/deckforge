@@ -1,0 +1,185 @@
+{
+	"bosses": [
+		{
+			"id": "awakened_one",
+			"name": "Awakened One",
+			"hp": 300,
+			"max_hp": 300,
+			"patterns": [
+				{
+					"name": "Slash",
+					"type": "attack",
+					"damage": 20,
+					"weight": 3
+				},
+				{
+					"name": "Soul Strike",
+					"type": "attack",
+					"damage": 6,
+					"times": 4,
+					"weight": 2
+				},
+				{
+					"name": "Rebirth",
+					"type": "special",
+					"special": "phase_two",
+					"weight": 0,
+					"on_death": true
+				}
+			],
+			"act": 3,
+			"type": "boss",
+			"description": "A cultist leader who awakens into a powerful form when defeated.",
+			"special_mechanic": "Two phases. Phase 1: 300 HP. Phase 2: Awakens with 300 HP and gains Strength when you play Powers.",
+			"phase_two": {
+				"hp": 300,
+				"patterns": [
+					{
+						"name": "Sludge",
+						"type": "attack_status",
+						"damage": 18,
+						"add_status": "void",
+						"amount": 1,
+						"weight": 3
+					},
+					{
+						"name": "Tackle",
+						"type": "attack",
+						"damage": 10,
+						"times": 3,
+						"weight": 2
+					},
+					{
+						"name": "Dark Echo",
+						"type": "special",
+						"special": "gain_strength_on_power",
+						"amount": 1,
+						"weight": 0,
+						"passive": true
+					}
+				]
+			}
+		},
+		{
+			"id": "time_eater",
+			"name": "Time Eater",
+			"hp": 456,
+			"max_hp": 456,
+			"patterns": [
+				{
+					"name": "Reverberate",
+					"type": "attack",
+					"damage": 7,
+					"times": 3,
+					"weight": 3
+				},
+				{
+					"name": "Head Slam",
+					"type": "attack",
+					"damage": 26,
+					"weight": 2
+				},
+				{
+					"name": "Haste",
+					"type": "buff",
+					"buff": "strength",
+					"amount": 2,
+					"weight": 2
+				}
+			],
+			"act": 3,
+			"type": "boss",
+			"description": "A temporal entity that punishes playing too many cards.",
+			"special_mechanic": "Every 12 cards played, Time Eater takes a turn immediately. Discourages spam strategies."
+		},
+		{
+			"id": "donu_and_deca",
+			"name": "Donu and Deca",
+			"hp": 250,
+			"max_hp": 250,
+			"patterns": [
+				{
+					"name": "Circle of Power",
+					"type": "buff",
+					"buff": "strength",
+					"amount": 3,
+					"weight": 2
+				},
+				{
+					"name": "Beam",
+					"type": "attack",
+					"damage": 10,
+					"times": 2,
+					"weight": 3
+				}
+			],
+			"act": 3,
+			"type": "boss",
+			"companion": "deca",
+			"description": "Twin constructs that buff each other when one is alive.",
+			"special_mechanic": "Two bosses. When one is alive, it buffs itself. Must defeat both."
+		},
+		{
+			"id": "deca",
+			"name": "Deca",
+			"hp": 250,
+			"max_hp": 250,
+			"patterns": [
+				{
+					"name": "Square of Protection",
+					"type": "block",
+					"block": 16,
+					"weight": 2
+				},
+				{
+					"name": "Beam",
+					"type": "attack",
+					"damage": 10,
+					"times": 2,
+					"weight": 3
+				}
+			],
+			"act": 3,
+			"type": "boss",
+			"companion": "donu",
+			"description": "Twin constructs that buff each other when one is alive.",
+			"special_mechanic": "Two bosses. When one is alive, it buffs itself. Must defeat both."
+		},
+		{
+			"id": "heart_of_the_spire",
+			"name": "The Heart",
+			"hp": 800,
+			"max_hp": 800,
+			"patterns": [
+				{
+					"name": "Blood Shots",
+					"type": "multi_attack",
+					"damage": 2,
+					"times": 15,
+					"weight": 3
+				},
+				{
+					"name": "Echo",
+					"type": "attack_debuff",
+					"damage": 45,
+					"debuff": "vulnerable",
+					"amount": 3,
+					"weight": 2
+				},
+				{
+					"name": "Buff",
+					"type": "buff_multi",
+					"buff_strength": 2,
+					"buff_artifact": 1,
+					"buff_beat": 1,
+					"weight": 2
+				}
+			],
+			"act": 3,
+			"type": "boss",
+			"description": "The corrupted heart at the center of the Spire. The true final boss.",
+			"special_mechanic": "Invulnerable first turn. Beat of Death: Takes 1 less damage from attacks for each card played. Gains Strength every turn.",
+			"is_final_boss": true
+		}
+	]
+}

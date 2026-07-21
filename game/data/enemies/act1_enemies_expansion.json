@@ -1,0 +1,153 @@
+{
+	"enemies": [
+		{
+			"id": "fungus_beast",
+			"name": "Fungus Beast",
+			"hp": 30,
+			"max_hp": 30,
+			"attack_damage": 8,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 8},
+				{"turn": 2, "intent": "buff", "value": 3},
+				{"turn": 3, "intent": "attack", "value": 10}
+			],
+			"gold_reward": [12, 18],
+			"encounter_weight": 0.9
+		},
+		{
+			"id": "spike_slime_l",
+			"name": "Spike Slime (L)",
+			"hp": 38,
+			"max_hp": 38,
+			"attack_damage": 10,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 10},
+				{"turn": 2, "intent": "attack", "value": 10},
+				{"turn": 3, "intent": "attack", "value": 16}
+			],
+			"gold_reward": [15, 20],
+			"encounter_weight": 0.8
+		},
+		{
+			"id": "looter",
+			"name": "Looter",
+			"hp": 48,
+			"max_hp": 48,
+			"attack_damage": 11,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 11},
+				{"turn": 2, "intent": "defend", "value": 8},
+				{"turn": 3, "intent": "attack", "value": 14}
+			],
+			"gold_reward": [25, 35],
+			"encounter_weight": 0.7
+		},
+		{
+			"id": "fat_gremlin",
+			"name": "Fat Gremlin",
+			"hp": 18,
+			"max_hp": 18,
+			"attack_damage": 5,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 5},
+				{"turn": 2, "intent": "defend", "value": 10},
+				{"turn": 3, "intent": "attack", "value": 5}
+			],
+			"gold_reward": [8, 12],
+			"encounter_weight": 1.3
+		},
+		{
+			"id": "mad_gremlin",
+			"name": "Mad Gremlin",
+			"hp": 22,
+			"max_hp": 22,
+			"attack_damage": 7,
+			"attack_pattern": [
+				{"turn": 1, "intent": "buff", "value": 1},
+				{"turn": 2, "intent": "attack", "value": 7},
+				{"turn": 3, "intent": "attack", "value": 10}
+			],
+			"gold_reward": [8, 12],
+			"encounter_weight": 1.3
+		},
+		{
+			"id": "slaver_red",
+			"name": "Slaver (Red)",
+			"hp": 50,
+			"max_hp": 50,
+			"attack_damage": 13,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 13},
+				{"turn": 2, "intent": "attack", "value": 13},
+				{"turn": 3, "intent": "defend", "value": 12}
+			],
+			"gold_reward": [18, 25],
+			"encounter_weight": 0.6
+		},
+		{
+			"id": "slaver_blue",
+			"name": "Slaver (Blue)",
+			"hp": 48,
+			"max_hp": 48,
+			"attack_damage": 12,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 12},
+				{"turn": 2, "intent": "buff", "value": 1},
+				{"turn": 3, "intent": "attack", "value": 15}
+			],
+			"gold_reward": [18, 25],
+			"encounter_weight": 0.6
+		},
+		{
+			"id": "blue_slaver_elite",
+			"name": "Blue Slaver",
+			"hp": 100,
+			"max_hp": 100,
+			"attack_damage": 16,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 16},
+				{"turn": 2, "intent": "defend", "value": 15},
+				{"turn": 3, "intent": "attack", "value": 20},
+				{"turn": 4, "intent": "buff", "value": 3}
+			],
+			"gold_reward": [40, 60],
+			"encounter_weight": 0.0,
+			"elite": true
+		},
+		{
+			"id": "gremlin_nob_elite",
+			"name": "Gremlin Nob",
+			"hp": 88,
+			"max_hp": 88,
+			"attack_damage": 14,
+			"attack_pattern": [
+				{"turn": 1, "intent": "buff", "value": 3},
+				{"turn": 2, "intent": "attack", "value": 14},
+				{"turn": 3, "intent": "attack", "value": 14},
+				{"turn": 4, "intent": "attack", "value": 18}
+			],
+			"gold_reward": [40, 60],
+			"encounter_weight": 0.0,
+			"elite": true,
+			"special": "enrage_on_skill"
+		},
+		{
+			"id": "lagavulin_elite",
+			"name": "Lagavulin",
+			"hp": 120,
+			"max_hp": 120,
+			"attack_damage": 20,
+			"attack_pattern": [
+				{"turn": 1, "intent": "sleep", "value": 0},
+				{"turn": 2, "intent": "sleep", "value": 0},
+				{"turn": 3, "intent": "attack", "value": 20},
+				{"turn": 4, "intent": "defend", "value": 12},
+				{"turn": 5, "intent": "attack", "value": 20}
+			],
+			"gold_reward": [40, 60],
+			"encounter_weight": 0.0,
+			"elite": true,
+			"special": "asleep_3_turns"
+		}
+	]
+}

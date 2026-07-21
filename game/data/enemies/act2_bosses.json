@@ -1,0 +1,129 @@
+{
+	"bosses": [
+		{
+			"id": "collector",
+			"name": "The Collector",
+			"hp": 282,
+			"max_hp": 282,
+			"patterns": [
+				{
+					"name": "Fireball",
+					"type": "attack",
+					"damage": 15,
+					"weight": 3
+				},
+				{
+					"name": "Buff",
+					"type": "buff",
+					"buff": "strength",
+					"amount": 3,
+					"weight": 2
+				},
+				{
+					"name": "Spawn",
+					"type": "summon",
+					"summon": "torch_head",
+					"weight": 2,
+					"max_summons": 3
+				},
+				{
+					"name": "Mega Debuff",
+					"type": "debuff_multi",
+					"debuff_weak": 3,
+					"debuff_vulnerable": 3,
+					"debuff_frail": 3,
+					"weight": 1
+				}
+			],
+			"act": 2,
+			"type": "boss",
+			"description": "A twisted curator who hoards tortured souls.",
+			"special_mechanic": "Summons Torch Head minions that must be dealt with."
+		},
+		{
+			"id": "automaton",
+			"name": "Bronze Automaton",
+			"hp": 300,
+			"max_hp": 300,
+			"patterns": [
+				{
+					"name": "Boost",
+					"type": "buff",
+					"buff": "strength",
+					"amount": 3,
+					"weight": 2,
+					"first_turn": true
+				},
+				{
+					"name": "Flail",
+					"type": "attack",
+					"damage": 7,
+					"times": 2,
+					"weight": 3
+				},
+				{
+					"name": "Hyper Beam",
+					"type": "attack",
+					"damage": 45,
+					"weight": 2,
+					"requires_charge": true
+				},
+				{
+					"name": "Stunned",
+					"type": "skip",
+					"weight": 1,
+					"after_hyper_beam": true
+				}
+			],
+			"act": 2,
+			"type": "boss",
+			"description": "A massive bronze construct with devastating power.",
+			"special_mechanic": "Charges up for Hyper Beam, then becomes Stunned for one turn."
+		},
+		{
+			"id": "champ",
+			"name": "The Champ",
+			"hp": 400,
+			"max_hp": 400,
+			"patterns": [
+				{
+					"name": "Face Slap",
+					"type": "attack",
+					"damage": 12,
+					"debuff": "weak",
+					"amount": 2,
+					"weight": 3
+				},
+				{
+					"name": "Heavy Slam",
+					"type": "attack",
+					"damage": 16,
+					"debuff": "vulnerable",
+					"amount": 2,
+					"weight": 3
+				},
+				{
+					"name": "Execute",
+					"type": "attack",
+					"damage": 10,
+					"times": 2,
+					"weight": 2
+				},
+				{
+					"name": "Grit",
+					"type": "block_buff",
+					"block": 15,
+					"buff": "metallicize",
+					"amount": 10,
+					"weight": 2
+				}
+			],
+			"act": 2,
+			"type": "boss",
+			"description": "A hulking champion who grows stronger when wounded.",
+			"special_mechanic": "Enrages at 50% HP, gaining increased Strength each turn.",
+			"enrage_threshold": 0.5,
+			"enrage_strength_per_turn": 3
+		}
+	]
+}

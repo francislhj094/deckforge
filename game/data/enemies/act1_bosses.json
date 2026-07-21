@@ -1,0 +1,57 @@
+{
+	"bosses": [
+		{
+			"id": "the_guardian",
+			"name": "The Guardian",
+			"hp": 250,
+			"max_hp": 250,
+			"attack_damage": 32,
+			"attack_pattern": [
+				{"turn": 1, "intent": "defend", "value": 9},
+				{"turn": 2, "intent": "attack", "value": 32},
+				{"turn": 3, "intent": "attack", "value": 32},
+				{"turn": 4, "intent": "buff", "value": 2},
+				{"turn": 5, "intent": "attack", "value": 32}
+			],
+			"gold_reward": [95, 105],
+			"encounter_weight": 0.0,
+			"boss": true,
+			"special": "mode_shift_at_half_hp"
+		},
+		{
+			"id": "hexaghost",
+			"name": "Hexaghost",
+			"hp": 260,
+			"max_hp": 260,
+			"attack_damage": 6,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack_multi", "value": 6, "hits": 6},
+				{"turn": 2, "intent": "buff", "value": 2},
+				{"turn": 3, "intent": "attack", "value": 45},
+				{"turn": 4, "intent": "attack_multi", "value": 6, "hits": 6},
+				{"turn": 5, "intent": "attack", "value": 45}
+			],
+			"gold_reward": [95, 105],
+			"encounter_weight": 0.0,
+			"boss": true,
+			"special": "burn_cards"
+		},
+		{
+			"id": "slime_boss",
+			"name": "Slime Boss",
+			"hp": 300,
+			"max_hp": 300,
+			"attack_damage": 35,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 35},
+				{"turn": 2, "intent": "defend", "value": 15},
+				{"turn": 3, "intent": "attack", "value": 35},
+				{"turn": 4, "intent": "attack", "value": 35}
+			],
+			"gold_reward": [95, 105],
+			"encounter_weight": 0.0,
+			"boss": true,
+			"special": "split_on_damage"
+		}
+	]
+}

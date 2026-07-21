@@ -1,0 +1,49 @@
+{
+	"characters": [
+		{
+			"id": "warrior",
+			"name": "The Ironclad",
+			"description": "A battle-hardened warrior who relies on strength and endurance.",
+			"starting_hp": 80,
+			"starting_gold": 99,
+			"starting_deck": [
+				"strike", "strike", "strike", "strike", "strike",
+				"defend", "defend", "defend", "defend", "defend",
+				"bash"
+			],
+			"starting_relic": "burning_blood",
+			"card_color": "red",
+			"archetype": "Strength-based attacks and defensive cards"
+		},
+		{
+			"id": "silent",
+			"name": "The Silent",
+			"description": "A deadly huntress who strikes from the shadows with precision and poison.",
+			"starting_hp": 70,
+			"starting_gold": 99,
+			"starting_deck": [
+				"strike_g", "strike_g", "strike_g", "strike_g", "strike_g",
+				"defend_g", "defend_g", "defend_g", "defend_g", "defend_g",
+				"survivor", "neutralize"
+			],
+			"starting_relic": "ring_of_snake",
+			"card_color": "green",
+			"archetype": "Poison, shivs, card draw, and combos"
+		},
+		{
+			"id": "defect",
+			"name": "The Defect",
+			"description": "A sentient automaton that channels elemental orbs into devastating attacks.",
+			"starting_hp": 75,
+			"starting_gold": 99,
+			"starting_deck": [
+				"strike_b", "strike_b", "strike_b", "strike_b", "strike_b",
+				"defend_b", "defend_b", "defend_b", "defend_b", "defend_b",
+				"zap", "dualcast"
+			],
+			"starting_relic": "cracked_core",
+			"card_color": "blue",
+			"archetype": "Orb channeling, focus scaling, and passive damage"
+		}
+	]
+}

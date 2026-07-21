@@ -1,0 +1,912 @@
+{
+	"cards": [
+		{
+			"id": "dagger_throw",
+			"name": "Dagger Throw",
+			"description": "Deal {damage} damage. Draw 1 card. Discard 1 card.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 9
+				},
+				{
+					"type": "draw",
+					"amount": 1
+				},
+				{
+					"type": "discard",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "dagger_throw_plus",
+			"name": "Dagger Throw+",
+			"description": "Deal {damage} damage. Draw 1 card. Discard 1 card.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 12
+				},
+				{
+					"type": "draw",
+					"amount": 1
+				},
+				{
+					"type": "discard",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "bouncing_flask",
+			"name": "Bouncing Flask",
+			"description": "Apply 3 Poison to a random enemy 3 times.",
+			"cost": 2,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "random_enemy",
+			"effects": [
+				{
+					"type": "apply_poison_random",
+					"amount": 3,
+					"times": 3
+				}
+			]
+		},
+		{
+			"id": "bouncing_flask_plus",
+			"name": "Bouncing Flask+",
+			"description": "Apply 4 Poison to a random enemy 3 times.",
+			"cost": 2,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "random_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_poison_random",
+					"amount": 4,
+					"times": 3
+				}
+			]
+		},
+		{
+			"id": "burst",
+			"name": "Burst",
+			"description": "Your next 2 Skills are played twice.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "rare",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "apply_buff",
+					"buff": "double_skill",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "burst_plus",
+			"name": "Burst+",
+			"description": "Your next 3 Skills are played twice.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "rare",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_buff",
+					"buff": "double_skill",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "catalyst",
+			"name": "Catalyst",
+			"description": "Double an enemy's Poison. Exhaust.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"exhaust": true,
+			"effects": [
+				{
+					"type": "double_poison"
+				}
+			]
+		},
+		{
+			"id": "catalyst_plus",
+			"name": "Catalyst+",
+			"description": "Triple an enemy's Poison. Exhaust.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"exhaust": true,
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "triple_poison"
+				}
+			]
+		},
+		{
+			"id": "cloak_and_dagger",
+			"name": "Cloak and Dagger",
+			"description": "Gain {block} Block. Add 1 Shiv to your hand.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "block",
+					"amount": 6
+				},
+				{
+					"type": "add_shivs",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "cloak_and_dagger_plus",
+			"name": "Cloak and Dagger+",
+			"description": "Gain {block} Block. Add 2 Shivs to your hand.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "block",
+					"amount": 6
+				},
+				{
+					"type": "add_shivs",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "endless_agony",
+			"name": "Endless Agony",
+			"description": "Deal {damage} damage. Whenever this card is Exhausted, add a copy of it to your hand.",
+			"cost": 0,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"exhaust": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 4
+				},
+				{
+					"type": "on_exhaust_copy"
+				}
+			]
+		},
+		{
+			"id": "endless_agony_plus",
+			"name": "Endless Agony+",
+			"description": "Deal {damage} damage. Whenever this card is Exhausted, add a copy of it to your hand.",
+			"cost": 0,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"exhaust": true,
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 6
+				},
+				{
+					"type": "on_exhaust_copy"
+				}
+			]
+		},
+		{
+			"id": "eviscerate",
+			"name": "Eviscerate",
+			"description": "Deal {damage} damage 3 times. Costs 1 less Energy for each card discarded this turn.",
+			"cost": 3,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 7
+				},
+				{
+					"type": "damage",
+					"amount": 7
+				},
+				{
+					"type": "damage",
+					"amount": 7
+				},
+				{
+					"type": "cost_reduction_discard"
+				}
+			]
+		},
+		{
+			"id": "eviscerate_plus",
+			"name": "Eviscerate+",
+			"description": "Deal {damage} damage 3 times. Costs 1 less Energy for each card discarded this turn.",
+			"cost": 3,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 9
+				},
+				{
+					"type": "damage",
+					"amount": 9
+				},
+				{
+					"type": "damage",
+					"amount": 9
+				},
+				{
+					"type": "cost_reduction_discard"
+				}
+			]
+		},
+		{
+			"id": "footwork",
+			"name": "Footwork",
+			"description": "Gain {dexterity} Dexterity.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "gain_dexterity",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "footwork_plus",
+			"name": "Footwork+",
+			"description": "Gain {dexterity} Dexterity.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "gain_dexterity",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "heel_hook",
+			"name": "Heel Hook",
+			"description": "Deal {damage} damage. If the enemy has Weak, gain {energy} Energy and draw 1 card.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 5
+				},
+				{
+					"type": "conditional_weak_bonus",
+					"energy": 1,
+					"draw": 1
+				}
+			]
+		},
+		{
+			"id": "heel_hook_plus",
+			"name": "Heel Hook+",
+			"description": "Deal {damage} damage. If the enemy has Weak, gain {energy} Energy and draw 1 card.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 8
+				},
+				{
+					"type": "conditional_weak_bonus",
+					"energy": 1,
+					"draw": 1
+				}
+			]
+		},
+		{
+			"id": "infinite_blades",
+			"name": "Infinite Blades",
+			"description": "Whenever you play a card, add a Shiv to your hand.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "rare",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "infinite_blades"
+				}
+			]
+		},
+		{
+			"id": "infinite_blades_plus",
+			"name": "Infinite Blades+",
+			"description": "Whenever you play a card, add a Shiv to your hand.",
+			"cost": 0,
+			"type": "power",
+			"rarity": "rare",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "infinite_blades"
+				}
+			]
+		},
+		{
+			"id": "leg_sweep",
+			"name": "Leg Sweep",
+			"description": "Gain {block} Block. Apply {weak} Weak.",
+			"cost": 2,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "block",
+					"amount": 11
+				},
+				{
+					"type": "apply_status",
+					"status": "weak",
+					"amount": 2,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "leg_sweep_plus",
+			"name": "Leg Sweep+",
+			"description": "Gain {block} Block. Apply {weak} Weak.",
+			"cost": 2,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "block",
+					"amount": 14
+				},
+				{
+					"type": "apply_status",
+					"status": "weak",
+					"amount": 2,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "malaise",
+			"name": "Malaise",
+			"description": "Enemy loses {strength} Strength. Apply {weak} Weak. Exhaust.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"exhaust": true,
+			"effects": [
+				{
+					"type": "reduce_strength",
+					"amount": 1
+				},
+				{
+					"type": "apply_status",
+					"status": "weak",
+					"amount": 1,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "malaise_plus",
+			"name": "Malaise+",
+			"description": "Enemy loses {strength} Strength. Apply {weak} Weak. Exhaust.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"exhaust": true,
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "reduce_strength",
+					"amount": 2
+				},
+				{
+					"type": "apply_status",
+					"status": "weak",
+					"amount": 2,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "noxious_fumes",
+			"name": "Noxious Fumes",
+			"description": "At the start of your turn, apply 2 Poison to ALL enemies.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "noxious_fumes"
+				}
+			]
+		},
+		{
+			"id": "noxious_fumes_plus",
+			"name": "Noxious Fumes+",
+			"description": "At the start of your turn, apply 3 Poison to ALL enemies.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "noxious_fumes",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "outmaneuver",
+			"name": "Outmaneuver",
+			"description": "Your next Attack costs 0. Gain {energy} Energy.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "next_attack_free"
+				},
+				{
+					"type": "gain_energy",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "outmaneuver_plus",
+			"name": "Outmaneuver+",
+			"description": "Your next Attack costs 0. Gain {energy} Energy.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "next_attack_free"
+				},
+				{
+					"type": "gain_energy",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "predator",
+			"name": "Predator",
+			"description": "Deal {damage} damage. Draw 2 cards.",
+			"cost": 2,
+			"type": "attack",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 15
+				},
+				{
+					"type": "draw",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "predator_plus",
+			"name": "Predator+",
+			"description": "Deal {damage} damage. Draw 2 cards.",
+			"cost": 2,
+			"type": "attack",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 20
+				},
+				{
+					"type": "draw",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "prepared",
+			"name": "Prepared",
+			"description": "Draw 2 cards. Discard 2 cards.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "draw",
+					"amount": 2
+				},
+				{
+					"type": "discard",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "prepared_plus",
+			"name": "Prepared+",
+			"description": "Draw 2 cards. Discard 1 card.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "draw",
+					"amount": 2
+				},
+				{
+					"type": "discard",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "skewer",
+			"name": "Skewer",
+			"description": "Deal {damage} damage X times.",
+			"cost": "X",
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage_x_times",
+					"amount": 7
+				}
+			]
+		},
+		{
+			"id": "skewer_plus",
+			"name": "Skewer+",
+			"description": "Deal {damage} damage X times.",
+			"cost": "X",
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage_x_times",
+					"amount": 10
+				}
+			]
+		},
+		{
+			"id": "storm_of_steel",
+			"name": "Storm of Steel",
+			"description": "Discard your hand. Add 1 Shiv to your hand for each card discarded.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "rare",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "discard_hand_for_shivs"
+				}
+			]
+		},
+		{
+			"id": "storm_of_steel_plus",
+			"name": "Storm of Steel+",
+			"description": "Discard your hand. Add 1 Shiv to your hand for each card discarded.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "rare",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "discard_hand_for_shivs"
+				}
+			]
+		},
+		{
+			"id": "sucker_punch",
+			"name": "Sucker Punch",
+			"description": "Deal {damage} damage. Apply {weak} Weak.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 7
+				},
+				{
+					"type": "apply_status",
+					"status": "weak",
+					"amount": 1,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "sucker_punch_plus",
+			"name": "Sucker Punch+",
+			"description": "Deal {damage} damage. Apply {weak} Weak.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 9
+				},
+				{
+					"type": "apply_status",
+					"status": "weak",
+					"amount": 2,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "terror",
+			"name": "Terror",
+			"description": "Apply 99 Vulnerable. Exhaust.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "rare",
+			"character": "silent",
+			"target": "single_enemy",
+			"exhaust": true,
+			"effects": [
+				{
+					"type": "apply_status",
+					"status": "vulnerable",
+					"amount": 99,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "terror_plus",
+			"name": "Terror+",
+			"description": "Apply 99 Vulnerable. Exhaust.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "rare",
+			"character": "silent",
+			"target": "single_enemy",
+			"exhaust": true,
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_status",
+					"status": "vulnerable",
+					"amount": 99,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "well_laid_plans",
+			"name": "Well-Laid Plans",
+			"description": "At the end of your turn, Retain up to 1 card.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "well_laid_plans",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "well_laid_plans_plus",
+			"name": "Well-Laid Plans+",
+			"description": "At the end of your turn, Retain up to 2 cards.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "well_laid_plans",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "wraith_form",
+			"name": "Wraith Form",
+			"description": "Gain 2 Intangible. At the end of your turn, lose 1 Dexterity.",
+			"cost": 3,
+			"type": "power",
+			"rarity": "rare",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "apply_buff",
+					"buff": "intangible",
+					"amount": 2
+				},
+				{
+					"type": "apply_debuff",
+					"debuff": "lose_dexterity",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "wraith_form_plus",
+			"name": "Wraith Form+",
+			"description": "Gain 3 Intangible. At the end of your turn, lose 1 Dexterity.",
+			"cost": 3,
+			"type": "power",
+			"rarity": "rare",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_buff",
+					"buff": "intangible",
+					"amount": 3
+				},
+				{
+					"type": "apply_debuff",
+					"debuff": "lose_dexterity",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "shiv",
+			"name": "Shiv",
+			"description": "Deal {damage} damage. Exhaust.",
+			"cost": 0,
+			"type": "attack",
+			"rarity": "special",
+			"character": "silent",
+			"target": "single_enemy",
+			"exhaust": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 4
+				}
+			]
+		},
+		{
+			"id": "shiv_plus",
+			"name": "Shiv+",
+			"description": "Deal {damage} damage. Exhaust.",
+			"cost": 0,
+			"type": "attack",
+			"rarity": "special",
+			"character": "silent",
+			"target": "single_enemy",
+			"exhaust": true,
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 6
+				}
+			]
+		}
+	]
+}

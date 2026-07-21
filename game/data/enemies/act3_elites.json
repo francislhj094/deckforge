@@ -1,0 +1,103 @@
+{
+	"enemies": [
+		{
+			"id": "giant_head",
+			"name": "Giant Head",
+			"hp": 500,
+			"max_hp": 500,
+			"patterns": [
+				{
+					"name": "Count",
+					"type": "special",
+					"special": "countdown",
+					"count": 1,
+					"weight": 1,
+					"first_turn": true
+				},
+				{
+					"name": "It Is Time",
+					"type": "instant_kill",
+					"weight": 0,
+					"when_count_zero": true
+				},
+				{
+					"name": "Glare",
+					"type": "debuff",
+					"debuff": "weak",
+					"amount": 1,
+					"weight": 3
+				}
+			],
+			"act": 3,
+			"type": "elite",
+			"description": "A massive head that counts down to instant death.",
+			"special_mechanic": "Instant kill after countdown reaches 0. Must be defeated quickly."
+		},
+		{
+			"id": "nemesis",
+			"name": "Nemesis",
+			"hp": 220,
+			"max_hp": 220,
+			"patterns": [
+				{
+					"name": "Scythe",
+					"type": "attack",
+					"damage": 45,
+					"weight": 3
+				},
+				{
+					"name": "Burn",
+					"type": "attack_status",
+					"damage": 6,
+					"add_status": "burn",
+					"amount": 3,
+					"weight": 2
+				},
+				{
+					"name": "Intangible",
+					"type": "buff",
+					"buff": "intangible",
+					"amount": 1,
+					"weight": 2
+				}
+			],
+			"act": 3,
+			"type": "elite",
+			"description": "A swift assassin that gains Intangible and deals massive damage.",
+			"special_mechanic": "Alternates between attacking and gaining Intangible"
+		},
+		{
+			"id": "reptomancer",
+			"name": "Reptomancer",
+			"hp": 180,
+			"max_hp": 180,
+			"patterns": [
+				{
+					"name": "Snake Strike",
+					"type": "attack",
+					"damage": 13,
+					"times": 2,
+					"weight": 3
+				},
+				{
+					"name": "Summon Daggers",
+					"type": "summon",
+					"summon": "snake_dagger",
+					"amount": 2,
+					"weight": 2,
+					"only_once": true
+				},
+				{
+					"name": "Big Bite",
+					"type": "attack",
+					"damage": 30,
+					"weight": 2
+				}
+			],
+			"act": 3,
+			"type": "elite",
+			"description": "A snake sorceress who summons deadly daggers.",
+			"special_mechanic": "Summons 2 Snake Daggers that must be dealt with"
+		}
+	]
+}

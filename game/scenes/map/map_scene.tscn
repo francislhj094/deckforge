@@ -1,0 +1,129 @@
+[gd_scene load_steps=2 format=3 uid="uid://bjvmx5kn8qs7p"]
+
+[ext_resource type="Script" path="res://scripts/map/map_scene.gd" id="1_map"]
+
+[node name="MapScene" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_map")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.945098, 0.929412, 0.894118, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer"]
+layout_mode = 2
+theme_override_constants/separation = 40
+
+[node name="TitleLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.121569, 0.141176, 0.129412, 1)
+theme_override_font_sizes/font_size = 48
+text = "CHOOSE YOUR PATH"
+horizontal_alignment = 1
+
+[node name="ActLabel" type="Label" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.768627, 0.380392, 0.184314, 1)
+theme_override_font_sizes/font_size = 28
+text = "Act 1 - Floor 1"
+horizontal_alignment = 1
+
+[node name="NodeGrid" type="VBoxContainer" parent="CenterContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="CombatButton" type="Button" parent="CenterContainer/VBoxContainer/NodeGrid"]
+custom_minimum_size = Vector2(500, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "⚔ COMBAT"
+
+[node name="EliteButton" type="Button" parent="CenterContainer/VBoxContainer/NodeGrid"]
+custom_minimum_size = Vector2(500, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "💀 ELITE"
+
+[node name="ShopButton" type="Button" parent="CenterContainer/VBoxContainer/NodeGrid"]
+custom_minimum_size = Vector2(500, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "🛒 SHOP"
+
+[node name="RestButton" type="Button" parent="CenterContainer/VBoxContainer/NodeGrid"]
+custom_minimum_size = Vector2(500, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "🔥 REST"
+
+[node name="EventButton" type="Button" parent="CenterContainer/VBoxContainer/NodeGrid"]
+custom_minimum_size = Vector2(500, 80)
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "❓ EVENT"
+
+[node name="StatusBar" type="HBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = -40.0
+offset_bottom = 100.0
+grow_horizontal = 2
+theme_override_constants/separation = 40
+
+[node name="HPLabel" type="Label" parent="StatusBar"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.121569, 0.141176, 0.129412, 1)
+theme_override_font_sizes/font_size = 24
+text = "HP: 80/80"
+vertical_alignment = 1
+
+[node name="GoldLabel" type="Label" parent="StatusBar"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.768627, 0.380392, 0.184314, 1)
+theme_override_font_sizes/font_size = 24
+text = "GOLD: 99"
+vertical_alignment = 1
+
+[node name="FloorLabel" type="Label" parent="StatusBar"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.360784, 0.388235, 0.364706, 1)
+theme_override_font_sizes/font_size = 24
+text = "Floor: 1 / 51"
+vertical_alignment = 1
+
+[node name="Spacer" type="Control" parent="StatusBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="MapButton" type="Button" parent="StatusBar"]
+custom_minimum_size = Vector2(150, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "MAP"
+
+[node name="DeckButton" type="Button" parent="StatusBar"]
+custom_minimum_size = Vector2(150, 60)
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "DECK"

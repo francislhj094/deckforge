@@ -1,0 +1,55 @@
+================================================================================
+                            DECK FORGE
+                  Premium Deck-Builder Roguelike
+================================================================================
+
+DEVELOPMENT
+-----------
+Solo Developer with AI Assistance (Claude Code)
+
+ENGINE
+------
+Godot Engine 4.6+ (MIT License)
+https://godotengine.org
+
+INSPIRATION
+-----------
+Slay the Spire - MegaCrit Games
+Balatro - LocalThunk
+Monster Train - Shiny Shoe
+
+SPECIAL THANKS
+--------------
+- The Godot community for amazing documentation
+- r/roguelikedev for design insights
+- Early playtesters (TBD)
+
+TOOLS USED
+----------
+- Godot 4.6+ (Game Engine)
+- Claude Code (AI Development Assistant)
+- Git (Version Control)
+- VS Code (Documentation)
+
+ASSET SOURCES (Current Build)
+------------------------------
+All visual assets: Placeholder programmer art
+All audio: Placeholder paths (assets pending)
+All code: Original implementation
+
+LEGAL
+-----
+Game Code: © 2026 - All Rights Reserved
+Godot Engine: MIT License
+Target Platform: Steam (PC/Steam Deck)
+
+CONTACT
+-------
+Status: Pre-Alpha Development
+Release Date: TBD (12-18 months estimated)
+
+================================================================================
+Built with ❤️ and a commitment to quality
+Version: 0.1.0 Pre-Alpha
+Build Date: 2026-07-20
+================================================================================

@@ -1,0 +1,96 @@
+{
+	"relics": [
+		{
+			"id": "akabeko",
+			"name": "Akabeko",
+			"description": "Your first attack each combat deals 8 additional damage.",
+			"rarity": "common",
+			"character": "neutral",
+			"effect_type": "first_attack_bonus",
+			"effect_value": 8
+		},
+		{
+			"id": "art_of_war",
+			"name": "Art of War",
+			"description": "If you do not play any Attacks during your turn, gain 1 Energy next turn.",
+			"rarity": "uncommon",
+			"character": "neutral",
+			"effect_type": "no_attack_energy",
+			"effect_value": 1
+		},
+		{
+			"id": "boot",
+			"name": "Boot",
+			"description": "Whenever you deal 4 or less unblocked damage, increase it to 5.",
+			"rarity": "common",
+			"character": "neutral",
+			"effect_type": "minimum_damage",
+			"effect_value": 5
+		},
+		{
+			"id": "ornamental_fan",
+			"name": "Ornamental Fan",
+			"description": "Every time you play 3 Attacks in a single turn, gain 4 Block.",
+			"rarity": "uncommon",
+			"character": "neutral",
+			"effect_type": "attack_count_block",
+			"effect_value": 4,
+			"threshold": 3
+		},
+		{
+			"id": "paper_frog",
+			"name": "Paper Frog",
+			"description": "Enemies with Vulnerable take 75% more damage rather than 50%.",
+			"rarity": "common",
+			"character": "neutral",
+			"effect_type": "vulnerable_boost",
+			"effect_value": 75
+		},
+		{
+			"id": "pen_nib",
+			"name": "Pen Nib",
+			"description": "Every 10th Attack you play deals double damage.",
+			"rarity": "rare",
+			"character": "neutral",
+			"effect_type": "attack_count_double",
+			"effect_value": 2,
+			"threshold": 10
+		},
+		{
+			"id": "preserved_insect",
+			"name": "Preserved Insect",
+			"description": "Elite enemies have 20% less HP.",
+			"rarity": "uncommon",
+			"character": "neutral",
+			"effect_type": "elite_hp_reduction",
+			"effect_value": 20
+		},
+		{
+			"id": "red_mask",
+			"name": "Red Mask",
+			"description": "At the end of your turn, gain 1 Weak on a random enemy.",
+			"rarity": "uncommon",
+			"character": "neutral",
+			"effect_type": "end_turn_weak",
+			"effect_value": 1
+		},
+		{
+			"id": "self_forming_clay",
+			"name": "Self-Forming Clay",
+			"description": "Whenever you lose HP in combat, gain 3 Block next turn.",
+			"rarity": "uncommon",
+			"character": "neutral",
+			"effect_type": "on_damage_block_next",
+			"effect_value": 3
+		},
+		{
+			"id": "tough_bandages",
+			"name": "Tough Bandages",
+			"description": "Whenever you Discard a card, gain 3 Block.",
+			"rarity": "uncommon",
+			"character": "neutral",
+			"effect_type": "discard_block",
+			"effect_value": 3
+		}
+	]
+}

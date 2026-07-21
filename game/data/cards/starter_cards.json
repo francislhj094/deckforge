@@ -1,0 +1,70 @@
+{
+	"cards": [
+		{
+			"id": "strike",
+			"name": "Strike",
+			"description": "Deal {damage} damage.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "neutral",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 6
+				}
+			]
+		},
+		{
+			"id": "strike_plus",
+			"name": "Strike+",
+			"description": "Deal {damage} damage.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "neutral",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 9
+				}
+			]
+		},
+		{
+			"id": "defend",
+			"name": "Defend",
+			"description": "Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "neutral",
+			"target": "self",
+			"effects": [
+				{
+					"type": "block",
+					"amount": 5
+				}
+			]
+		},
+		{
+			"id": "defend_plus",
+			"name": "Defend+",
+			"description": "Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "neutral",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "block",
+					"amount": 8
+				}
+			]
+		}
+	]
+}

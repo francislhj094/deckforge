@@ -1,0 +1,74 @@
+{
+	"enemies": [
+		{
+			"id": "cultist",
+			"name": "Cultist",
+			"hp": 52,
+			"max_hp": 52,
+			"attack_damage": 7,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 7},
+				{"turn": 2, "intent": "attack", "value": 7},
+				{"turn": 3, "intent": "buff", "value": 3}
+			],
+			"gold_reward": [10, 15],
+			"encounter_weight": 1.0
+		},
+		{
+			"id": "jaw_worm",
+			"name": "Jaw Worm",
+			"hp": 44,
+			"max_hp": 44,
+			"attack_damage": 12,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 12},
+				{"turn": 2, "intent": "defend", "value": 6},
+				{"turn": 3, "intent": "attack", "value": 12}
+			],
+			"gold_reward": [10, 15],
+			"encounter_weight": 1.0
+		},
+		{
+			"id": "red_louse",
+			"name": "Red Louse",
+			"hp": 13,
+			"max_hp": 13,
+			"attack_damage": 6,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 6},
+				{"turn": 2, "intent": "buff", "value": 3},
+				{"turn": 3, "intent": "attack", "value": 6}
+			],
+			"gold_reward": [5, 10],
+			"encounter_weight": 1.2
+		},
+		{
+			"id": "green_louse",
+			"name": "Green Louse",
+			"hp": 14,
+			"max_hp": 14,
+			"attack_damage": 5,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 5},
+				{"turn": 2, "intent": "defend", "value": 4},
+				{"turn": 3, "intent": "attack", "value": 5}
+			],
+			"gold_reward": [5, 10],
+			"encounter_weight": 1.2
+		},
+		{
+			"id": "acid_slime_m",
+			"name": "Acid Slime (M)",
+			"hp": 28,
+			"max_hp": 28,
+			"attack_damage": 7,
+			"attack_pattern": [
+				{"turn": 1, "intent": "attack", "value": 10},
+				{"turn": 2, "intent": "attack", "value": 7},
+				{"turn": 3, "intent": "defend", "value": 9}
+			],
+			"gold_reward": [8, 13],
+			"encounter_weight": 0.8
+		}
+	]
+}

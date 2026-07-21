@@ -1,0 +1,241 @@
+{
+	"events": [
+		{
+			"id": "mysterious_shrine",
+			"name": "Mysterious Shrine",
+			"description": "You encounter a strange shrine emanating power.",
+			"image": "shrine",
+			"choices": [
+				{
+					"text": "Pray at the shrine",
+					"outcomes": [
+						{"type": "gain_max_hp", "amount": 10, "weight": 1},
+						{"type": "gain_relic", "rarity": "common", "weight": 1},
+						{"type": "curse", "amount": 1, "weight": 1}
+					]
+				},
+				{
+					"text": "Leave it alone",
+					"outcomes": [
+						{"type": "nothing", "weight": 1}
+					]
+				}
+			]
+		},
+		{
+			"id": "golden_idol",
+			"name": "Golden Idol",
+			"description": "A golden idol rests on a pedestal. It looks valuable but dangerous.",
+			"image": "idol",
+			"choices": [
+				{
+					"text": "Take the idol",
+					"outcomes": [
+						{"type": "gain_gold", "amount": 250, "weight": 1},
+						{"type": "lose_hp_percent", "amount": 25, "weight": 1}
+					]
+				},
+				{
+					"text": "Leave it",
+					"outcomes": [
+						{"type": "nothing", "weight": 1}
+					]
+				}
+			]
+		},
+		{
+			"id": "merchant",
+			"name": "Traveling Merchant",
+			"description": "A merchant offers you a special deal.",
+			"image": "merchant",
+			"choices": [
+				{
+					"text": "Trade HP for Gold (Lose 15 HP, Gain 100 Gold)",
+					"outcomes": [
+						{"type": "lose_hp", "amount": 15, "weight": 1},
+						{"type": "gain_gold", "amount": 100, "weight": 1}
+					],
+					"requires": {"min_hp": 20}
+				},
+				{
+					"text": "Trade Gold for Card Removal (Pay 50 Gold)",
+					"outcomes": [
+						{"type": "lose_gold", "amount": 50, "weight": 1},
+						{"type": "remove_card", "amount": 1, "weight": 1}
+					],
+					"requires": {"min_gold": 50}
+				},
+				{
+					"text": "No thanks",
+					"outcomes": [
+						{"type": "nothing", "weight": 1}
+					]
+				}
+			]
+		},
+		{
+			"id": "bonfire",
+			"name": "Bonfire Spirits",
+			"description": "Ghostly spirits dance around a bonfire. They seem friendly.",
+			"image": "bonfire",
+			"choices": [
+				{
+					"text": "Join the spirits",
+					"outcomes": [
+						{"type": "heal", "amount": 15, "weight": 2},
+						{"type": "upgrade_random", "amount": 1, "weight": 1}
+					]
+				},
+				{
+					"text": "Watch from afar",
+					"outcomes": [
+						{"type": "heal", "amount": 8, "weight": 1}
+					]
+				}
+			]
+		},
+		{
+			"id": "treasure_chest",
+			"name": "Treasure Chest",
+			"description": "An ornate chest lies before you. It might be trapped.",
+			"image": "chest",
+			"choices": [
+				{
+					"text": "Open carefully",
+					"outcomes": [
+						{"type": "gain_gold", "amount": 75, "weight": 3},
+						{"type": "gain_relic", "rarity": "common", "weight": 1},
+						{"type": "lose_hp", "amount": 10, "weight": 1}
+					]
+				},
+				{
+					"text": "Smash it open",
+					"outcomes": [
+						{"type": "gain_gold", "amount": 50, "weight": 2},
+						{"type": "lose_hp", "amount": 15, "weight": 1}
+					]
+				},
+				{
+					"text": "Leave it",
+					"outcomes": [
+						{"type": "nothing", "weight": 1}
+					]
+				}
+			]
+		},
+		{
+			"id": "ancient_writing",
+			"name": "Ancient Writing",
+			"description": "Strange runes glow on the wall. You can barely decipher them.",
+			"image": "writing",
+			"choices": [
+				{
+					"text": "Study the runes",
+					"outcomes": [
+						{"type": "upgrade_random", "amount": 2, "weight": 2},
+						{"type": "lose_hp", "amount": 8, "weight": 1}
+					]
+				},
+				{
+					"text": "Ignore them",
+					"outcomes": [
+						{"type": "nothing", "weight": 1}
+					]
+				}
+			]
+		},
+		{
+			"id": "mushroom_colony",
+			"name": "Mushroom Colony",
+			"description": "Strange glowing mushrooms cover the ground.",
+			"image": "mushrooms",
+			"choices": [
+				{
+					"text": "Eat a mushroom",
+					"outcomes": [
+						{"type": "gain_max_hp", "amount": 12, "weight": 2},
+						{"type": "lose_max_hp", "amount": 8, "weight": 1},
+						{"type": "heal_full", "weight": 1}
+					]
+				},
+				{
+					"text": "Don't eat them",
+					"outcomes": [
+						{"type": "nothing", "weight": 1}
+					]
+				}
+			]
+		},
+		{
+			"id": "winding_halls",
+			"name": "Winding Halls",
+			"description": "You can take a shortcut or explore thoroughly.",
+			"image": "halls",
+			"choices": [
+				{
+					"text": "Take the shortcut",
+					"outcomes": [
+						{"type": "nothing", "weight": 1}
+					]
+				},
+				{
+					"text": "Search thoroughly",
+					"outcomes": [
+						{"type": "gain_gold", "amount": 40, "weight": 2},
+						{"type": "gain_card", "rarity": "common", "weight": 1},
+						{"type": "nothing", "weight": 1}
+					]
+				}
+			]
+		},
+		{
+			"id": "beggar",
+			"name": "Beggar",
+			"description": "A beggar asks for your help.",
+			"image": "beggar",
+			"choices": [
+				{
+					"text": "Give 50 gold",
+					"outcomes": [
+						{"type": "lose_gold", "amount": 50, "weight": 1},
+						{"type": "gain_relic", "rarity": "uncommon", "weight": 1}
+					],
+					"requires": {"min_gold": 50}
+				},
+				{
+					"text": "Give nothing",
+					"outcomes": [
+						{"type": "nothing", "weight": 1}
+					]
+				}
+			]
+		},
+		{
+			"id": "cursed_tome",
+			"name": "Cursed Tome",
+			"description": "An ancient book pulses with dark energy.",
+			"image": "tome",
+			"choices": [
+				{
+					"text": "Read the tome",
+					"outcomes": [
+						{"type": "gain_card", "rarity": "rare", "weight": 1},
+						{"type": "curse", "amount": 2, "weight": 1}
+					]
+				},
+				{
+					"text": "Burn it",
+					"outcomes": [
+						{"type": "heal", "amount": 10, "weight": 1}
+					]
+				},
+				{
+					"text": "Leave it",
+					"outcomes": [
+						{"type": "nothing", "weight": 1}
+					]
+				}
+			]
+		}
+	]
+}

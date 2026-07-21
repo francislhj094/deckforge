@@ -1,0 +1,661 @@
+{
+	"cards": [
+		{
+			"id": "barrage",
+			"name": "Barrage",
+			"description": "Deal {damage} damage 4 times.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "defect",
+			"target": "random_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 4
+				},
+				{
+					"type": "damage",
+					"amount": 4
+				},
+				{
+					"type": "damage",
+					"amount": 4
+				},
+				{
+					"type": "damage",
+					"amount": 4
+				}
+			]
+		},
+		{
+			"id": "barrage_plus",
+			"name": "Barrage+",
+			"description": "Deal {damage} damage 4 times.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "defect",
+			"target": "random_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 6
+				},
+				{
+					"type": "damage",
+					"amount": 6
+				},
+				{
+					"type": "damage",
+					"amount": 6
+				},
+				{
+					"type": "damage",
+					"amount": 6
+				}
+			]
+		},
+		{
+			"id": "capacitor",
+			"name": "Capacitor",
+			"description": "Gain 2 Orb slots.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "gain_orb_slots",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "capacitor_plus",
+			"name": "Capacitor+",
+			"description": "Gain 3 Orb slots.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "gain_orb_slots",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "defragment",
+			"name": "Defragment",
+			"description": "Gain {focus} Focus.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "gain_focus",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "defragment_plus",
+			"name": "Defragment+",
+			"description": "Gain {focus} Focus.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "gain_focus",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "electrodynamics",
+			"name": "Electrodynamics",
+			"description": "Lightning now hits ALL enemies. Channel 2 Lightning.",
+			"cost": 2,
+			"type": "power",
+			"rarity": "rare",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "lightning_aoe"
+				},
+				{
+					"type": "channel_orb",
+					"orb": "lightning",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "electrodynamics_plus",
+			"name": "Electrodynamics+",
+			"description": "Lightning now hits ALL enemies. Channel 3 Lightning.",
+			"cost": 2,
+			"type": "power",
+			"rarity": "rare",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "lightning_aoe"
+				},
+				{
+					"type": "channel_orb",
+					"orb": "lightning",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "glacier",
+			"name": "Glacier",
+			"description": "Gain {block} Block. Channel 2 Frost.",
+			"cost": 2,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "block",
+					"amount": 7
+				},
+				{
+					"type": "channel_orb",
+					"orb": "frost",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "glacier_plus",
+			"name": "Glacier+",
+			"description": "Gain {block} Block. Channel 2 Frost.",
+			"cost": 2,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "block",
+					"amount": 10
+				},
+				{
+					"type": "channel_orb",
+					"orb": "frost",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "heatsinks",
+			"name": "Heatsinks",
+			"description": "Whenever you play a Power card, draw 1 card.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "heatsinks"
+				}
+			]
+		},
+		{
+			"id": "heatsinks_plus",
+			"name": "Heatsinks+",
+			"description": "Whenever you play a Power card, draw 2 cards.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "heatsinks",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "loop",
+			"name": "Loop",
+			"description": "At the start of your turn, trigger the passive ability of your next Orb.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "loop"
+				}
+			]
+		},
+		{
+			"id": "loop_plus",
+			"name": "Loop+",
+			"description": "At the start of your turn, trigger the passive ability of your next Orb.",
+			"cost": 0,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "loop"
+				}
+			]
+		},
+		{
+			"id": "meteor_strike",
+			"name": "Meteor Strike",
+			"description": "Deal {damage} damage. Channel 3 Plasma.",
+			"cost": 5,
+			"type": "attack",
+			"rarity": "rare",
+			"character": "defect",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 24
+				},
+				{
+					"type": "channel_orb",
+					"orb": "plasma",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "meteor_strike_plus",
+			"name": "Meteor Strike+",
+			"description": "Deal {damage} damage. Channel 3 Plasma.",
+			"cost": 5,
+			"type": "attack",
+			"rarity": "rare",
+			"character": "defect",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 30
+				},
+				{
+					"type": "channel_orb",
+					"orb": "plasma",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "multicast",
+			"name": "Multi-cast",
+			"description": "Evoke all of your Orbs. They do not trigger their passive ability.",
+			"cost": "X",
+			"type": "skill",
+			"rarity": "rare",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "evoke_all_orbs"
+				}
+			]
+		},
+		{
+			"id": "multicast_plus",
+			"name": "Multi-cast+",
+			"description": "Evoke all of your Orbs. They do not trigger their passive ability.",
+			"cost": "X",
+			"type": "skill",
+			"rarity": "rare",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "evoke_all_orbs"
+				}
+			]
+		},
+		{
+			"id": "rainbow",
+			"name": "Rainbow",
+			"description": "Channel 1 Lightning. Channel 1 Frost. Channel 1 Dark.",
+			"cost": 2,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "channel_orb",
+					"orb": "lightning",
+					"amount": 1
+				},
+				{
+					"type": "channel_orb",
+					"orb": "frost",
+					"amount": 1
+				},
+				{
+					"type": "channel_orb",
+					"orb": "dark",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "rainbow_plus",
+			"name": "Rainbow+",
+			"description": "Channel 1 Lightning. Channel 1 Frost. Channel 1 Dark.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "channel_orb",
+					"orb": "lightning",
+					"amount": 1
+				},
+				{
+					"type": "channel_orb",
+					"orb": "frost",
+					"amount": 1
+				},
+				{
+					"type": "channel_orb",
+					"orb": "dark",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "recursion",
+			"name": "Recursion",
+			"description": "Evoke your next Orb. Channel that Orb.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "evoke_and_rechannel"
+				}
+			]
+		},
+		{
+			"id": "recursion_plus",
+			"name": "Recursion+",
+			"description": "Evoke your next Orb. Channel that Orb.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "evoke_and_rechannel"
+				}
+			]
+		},
+		{
+			"id": "stack",
+			"name": "Stack",
+			"description": "Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "block",
+					"amount": 0
+				},
+				{
+					"type": "block_increase_per_turn",
+					"amount": 4
+				}
+			]
+		},
+		{
+			"id": "stack_plus",
+			"name": "Stack+",
+			"description": "Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "block",
+					"amount": 0
+				},
+				{
+					"type": "block_increase_per_turn",
+					"amount": 6
+				}
+			]
+		},
+		{
+			"id": "static_discharge",
+			"name": "Static Discharge",
+			"description": "Whenever you receive unblocked attack damage, Channel 1 Lightning.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "static_discharge"
+				}
+			]
+		},
+		{
+			"id": "static_discharge_plus",
+			"name": "Static Discharge+",
+			"description": "Whenever you receive unblocked attack damage, Channel 1 Lightning.",
+			"cost": 0,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "static_discharge"
+				}
+			]
+		},
+		{
+			"id": "storm",
+			"name": "Storm",
+			"description": "Whenever you play a Power card, Channel 1 Lightning.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "storm"
+				}
+			]
+		},
+		{
+			"id": "storm_plus",
+			"name": "Storm+",
+			"description": "Whenever you play a Power card, Channel 1 Lightning.",
+			"cost": 0,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "storm"
+				}
+			]
+		},
+		{
+			"id": "tempest",
+			"name": "Tempest",
+			"description": "Channel X Lightning. Exhaust.",
+			"cost": "X",
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"exhaust": true,
+			"effects": [
+				{
+					"type": "channel_x_orbs",
+					"orb": "lightning"
+				}
+			]
+		},
+		{
+			"id": "tempest_plus",
+			"name": "Tempest+",
+			"description": "Channel X Lightning.",
+			"cost": "X",
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "channel_x_orbs",
+					"orb": "lightning"
+				}
+			]
+		},
+		{
+			"id": "thunder_strike",
+			"name": "Thunder Strike",
+			"description": "Deal {damage} damage. Deal 5 additional damage for each Lightning channeled this combat.",
+			"cost": 3,
+			"type": "attack",
+			"rarity": "rare",
+			"character": "defect",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 7
+				},
+				{
+					"type": "damage_per_lightning_channeled",
+					"amount": 5
+				}
+			]
+		},
+		{
+			"id": "thunder_strike_plus",
+			"name": "Thunder Strike+",
+			"description": "Deal {damage} damage. Deal 7 additional damage for each Lightning channeled this combat.",
+			"cost": 3,
+			"type": "attack",
+			"rarity": "rare",
+			"character": "defect",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 9
+				},
+				{
+					"type": "damage_per_lightning_channeled",
+					"amount": 7
+				}
+			]
+		},
+		{
+			"id": "turbo",
+			"name": "Turbo",
+			"description": "Gain {energy} Energy. Add a Void card to your discard pile.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "gain_energy",
+					"amount": 2
+				},
+				{
+					"type": "add_curse_void"
+				}
+			]
+		},
+		{
+			"id": "turbo_plus",
+			"name": "Turbo+",
+			"description": "Gain {energy} Energy. Add a Void card to your discard pile.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "gain_energy",
+					"amount": 3
+				},
+				{
+					"type": "add_curse_void"
+				}
+			]
+		}
+	]
+}

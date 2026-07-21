@@ -1,0 +1,266 @@
+{
+	"enemies": [
+		{
+			"id": "writhing_mass",
+			"name": "Writhing Mass",
+			"hp": 150,
+			"max_hp": 150,
+			"patterns": [
+				{
+					"name": "Implant",
+					"type": "attack_curse",
+					"damage": 9,
+					"add_curse": "parasite",
+					"weight": 3
+				},
+				{
+					"name": "Wither",
+					"type": "attack",
+					"damage": 12,
+					"debuff": "strength_down",
+					"amount": 2,
+					"weight": 2
+				},
+				{
+					"name": "Multi-Wound",
+					"type": "multi_attack",
+					"damage": 7,
+					"times": 3,
+					"weight": 2
+				}
+			],
+			"act": 3,
+			"type": "normal",
+			"description": "A writhing mass of corrupted flesh that plants parasitic curses."
+		},
+		{
+			"id": "spiker",
+			"name": "Spiker",
+			"hp": 98,
+			"max_hp": 98,
+			"patterns": [
+				{
+					"name": "Spike",
+					"type": "attack",
+					"damage": 18,
+					"weight": 3
+				},
+				{
+					"name": "Gain Thorns",
+					"type": "buff",
+					"buff": "thorns",
+					"amount": 4,
+					"weight": 2
+				}
+			],
+			"act": 3,
+			"type": "normal",
+			"description": "A spiked creature that reflects damage back at attackers."
+		},
+		{
+			"id": "exploding_orb",
+			"name": "Exploding Orb",
+			"hp": 65,
+			"max_hp": 65,
+			"patterns": [
+				{
+					"name": "Charging",
+					"type": "buff",
+					"buff": "strength",
+					"amount": 3,
+					"weight": 2
+				},
+				{
+					"name": "Mega Explosion",
+					"type": "attack_all",
+					"damage": 40,
+					"weight": 1,
+					"requires_charge": true
+				}
+			],
+			"act": 3,
+			"type": "normal",
+			"description": "An unstable orb that charges up for a devastating explosion."
+		},
+		{
+			"id": "transient",
+			"name": "Transient",
+			"hp": 99,
+			"max_hp": 99,
+			"patterns": [
+				{
+					"name": "Attack",
+					"type": "attack",
+					"damage": 30,
+					"weight": 4
+				},
+				{
+					"name": "Fading",
+					"type": "special",
+					"special": "vanish_after_turns",
+					"turns": 3,
+					"weight": 0
+				}
+			],
+			"act": 3,
+			"type": "normal",
+			"description": "A powerful entity that vanishes after 3 turns if not defeated.",
+			"special_mechanic": "Disappears after 3 turns, granting no rewards"
+		},
+		{
+			"id": "repulsor",
+			"name": "Repulsor",
+			"hp": 82,
+			"max_hp": 82,
+			"patterns": [
+				{
+					"name": "Bash",
+					"type": "attack",
+					"damage": 13,
+					"weight": 3
+				},
+				{
+					"name": "Repulse",
+					"type": "debuff_shuffle",
+					"debuff": "dazed",
+					"shuffle_cards": 2,
+					"weight": 2
+				}
+			],
+			"act": 3,
+			"type": "normal",
+			"description": "A telekinetic enemy that shuffles Dazed cards into your deck."
+		},
+		{
+			"id": "darklings",
+			"name": "Darklings",
+			"hp": 45,
+			"max_hp": 45,
+			"patterns": [
+				{
+					"name": "Chomp",
+					"type": "attack",
+					"damage": 9,
+					"weight": 3
+				},
+				{
+					"name": "Regrow",
+					"type": "summon",
+					"summon": "darkling",
+					"weight": 1,
+					"on_death": true
+				}
+			],
+			"act": 3,
+			"type": "normal",
+			"description": "Small creatures that spawn another Darkling when killed.",
+			"special_mechanic": "Summons another Darkling on death (first time only)",
+			"spawn_count": 3
+		},
+		{
+			"id": "maw",
+			"name": "Maw",
+			"hp": 300,
+			"max_hp": 300,
+			"patterns": [
+				{
+					"name": "Slam",
+					"type": "attack",
+					"damage": 25,
+					"weight": 3
+				},
+				{
+					"name": "Drool",
+					"type": "debuff",
+					"debuff": "frail",
+					"amount": 3,
+					"weight": 2
+				},
+				{
+					"name": "Roar",
+					"type": "buff",
+					"buff": "strength",
+					"amount": 5,
+					"weight": 1
+				}
+			],
+			"act": 3,
+			"type": "normal",
+			"description": "A massive maw with tremendous HP and power."
+		},
+		{
+			"id": "jaw_worm_horde",
+			"name": "Jaw Worm Horde",
+			"hp": 42,
+			"max_hp": 42,
+			"patterns": [
+				{
+					"name": "Thrash",
+					"type": "attack",
+					"damage": 7,
+					"weight": 3
+				},
+				{
+					"name": "Bellow",
+					"type": "buff",
+					"buff": "strength",
+					"amount": 4,
+					"weight": 2
+				}
+			],
+			"act": 3,
+			"type": "normal",
+			"description": "A group of evolved Jaw Worms with increased power.",
+			"spawn_count": 4
+		},
+		{
+			"id": "shelled_guardian",
+			"name": "Shelled Guardian",
+			"hp": 180,
+			"max_hp": 180,
+			"patterns": [
+				{
+					"name": "Slam",
+					"type": "attack",
+					"damage": 20,
+					"weight": 3
+				},
+				{
+					"name": "Defensive Mode",
+					"type": "block_buff",
+					"block": 30,
+					"buff": "metallicize",
+					"amount": 15,
+					"weight": 2
+				}
+			],
+			"act": 3,
+			"type": "normal",
+			"description": "A heavily armored guardian with strong defensive abilities."
+		},
+		{
+			"id": "spire_growth",
+			"name": "Spire Growth",
+			"hp": 120,
+			"max_hp": 120,
+			"patterns": [
+				{
+					"name": "Smash",
+					"type": "attack",
+					"damage": 16,
+					"weight": 3
+				},
+				{
+					"name": "Constrict",
+					"type": "debuff_damage",
+					"damage": 10,
+					"add_card": "slimed",
+					"weight": 2
+				}
+			],
+			"act": 3,
+			"type": "normal",
+			"description": "Corrupted spire matter that adds Slimed cards to your deck."
+		}
+	]
+}

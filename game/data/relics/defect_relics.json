@@ -1,0 +1,97 @@
+{
+	"relics": [
+		{
+			"id": "cracked_core",
+			"name": "Cracked Core",
+			"description": "At the start of each combat, Channel 1 Lightning.",
+			"rarity": "starter",
+			"character": "defect",
+			"effect_type": "start_combat_channel",
+			"orb": "lightning",
+			"effect_value": 1
+		},
+		{
+			"id": "data_disk",
+			"name": "Data Disk",
+			"description": "Start each combat with 1 Focus.",
+			"rarity": "common",
+			"character": "defect",
+			"effect_type": "start_combat_focus",
+			"effect_value": 1
+		},
+		{
+			"id": "emotion_chip",
+			"name": "Emotion Chip",
+			"description": "If you lose HP in combat, trigger the passive ability of all your Orbs.",
+			"rarity": "uncommon",
+			"character": "defect",
+			"effect_type": "damage_trigger_orbs",
+			"effect_value": 1
+		},
+		{
+			"id": "frozen_core",
+			"name": "Frozen Core",
+			"description": "If you end your turn with empty Orb slots, Channel 1 Frost.",
+			"rarity": "uncommon",
+			"character": "defect",
+			"effect_type": "empty_slots_channel_frost",
+			"effect_value": 1
+		},
+		{
+			"id": "gold_plated_cables",
+			"name": "Gold-Plated Cables",
+			"description": "Your rightmost Orb triggers its passive ability an additional time.",
+			"rarity": "uncommon",
+			"character": "defect",
+			"effect_type": "rightmost_orb_double",
+			"effect_value": 1
+		},
+		{
+			"id": "inserter",
+			"name": "Inserter",
+			"description": "Every 2 turns, Channel a random Orb.",
+			"rarity": "common",
+			"character": "defect",
+			"effect_type": "periodic_random_orb",
+			"effect_value": 2
+		},
+		{
+			"id": "nuclear_battery",
+			"name": "Nuclear Battery",
+			"description": "At the start of each combat, Channel 1 Plasma.",
+			"rarity": "rare",
+			"character": "defect",
+			"effect_type": "start_combat_channel",
+			"orb": "plasma",
+			"effect_value": 1
+		},
+		{
+			"id": "runic_capacitor",
+			"name": "Runic Capacitor",
+			"description": "Start each combat with 3 additional Orb slots.",
+			"rarity": "uncommon",
+			"character": "defect",
+			"effect_type": "start_combat_orb_slots",
+			"effect_value": 3
+		},
+		{
+			"id": "symbiotic_virus",
+			"name": "Symbiotic Virus",
+			"description": "At the start of each combat, Channel 1 Dark.",
+			"rarity": "rare",
+			"character": "defect",
+			"effect_type": "start_combat_channel",
+			"orb": "dark",
+			"effect_value": 1
+		},
+		{
+			"id": "turbo_egg",
+			"name": "Turbo Egg",
+			"description": "Upgraded all Strike and Defend cards.",
+			"rarity": "common",
+			"character": "defect",
+			"effect_type": "upgrade_starter_cards",
+			"effect_value": 1
+		}
+	]
+}

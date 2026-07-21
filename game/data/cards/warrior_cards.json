@@ -1,0 +1,466 @@
+{
+	"cards": [
+		{
+			"id": "bash",
+			"name": "Bash",
+			"description": "Deal {damage} damage. Apply {vulnerable} Vulnerable.",
+			"cost": 2,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 8
+				},
+				{
+					"type": "apply_status",
+					"status": "vulnerable",
+					"amount": 2,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "bash_plus",
+			"name": "Bash+",
+			"description": "Deal {damage} damage. Apply {vulnerable} Vulnerable.",
+			"cost": 2,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 10
+				},
+				{
+					"type": "apply_status",
+					"status": "vulnerable",
+					"amount": 3,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "heavy_strike",
+			"name": "Heavy Strike",
+			"description": "Deal {damage} damage.",
+			"cost": 2,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 14
+				}
+			]
+		},
+		{
+			"id": "heavy_strike_plus",
+			"name": "Heavy Strike+",
+			"description": "Deal {damage} damage.",
+			"cost": 2,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 20
+				}
+			]
+		},
+		{
+			"id": "cleave",
+			"name": "Cleave",
+			"description": "Deal {damage} damage to ALL enemies.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "warrior",
+			"target": "all_enemies",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 8
+				}
+			]
+		},
+		{
+			"id": "cleave_plus",
+			"name": "Cleave+",
+			"description": "Deal {damage} damage to ALL enemies.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "warrior",
+			"target": "all_enemies",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 11
+				}
+			]
+		},
+		{
+			"id": "twin_strike",
+			"name": "Twin Strike",
+			"description": "Deal {damage} damage twice.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 5
+				},
+				{
+					"type": "damage",
+					"amount": 5
+				}
+			]
+		},
+		{
+			"id": "twin_strike_plus",
+			"name": "Twin Strike+",
+			"description": "Deal {damage} damage twice.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 7
+				},
+				{
+					"type": "damage",
+					"amount": 7
+				}
+			]
+		},
+		{
+			"id": "shrug_it_off",
+			"name": "Shrug It Off",
+			"description": "Gain {block} Block. Draw {draw} card.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "self",
+			"effects": [
+				{
+					"type": "block",
+					"amount": 7
+				},
+				{
+					"type": "draw",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "shrug_it_off_plus",
+			"name": "Shrug It Off+",
+			"description": "Gain {block} Block. Draw {draw} card.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "block",
+					"amount": 10
+				},
+				{
+					"type": "draw",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "iron_wave",
+			"name": "Iron Wave",
+			"description": "Gain {block} Block. Deal {damage} damage.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "block",
+					"amount": 5
+				},
+				{
+					"type": "damage",
+					"amount": 5
+				}
+			]
+		},
+		{
+			"id": "iron_wave_plus",
+			"name": "Iron Wave+",
+			"description": "Gain {block} Block. Deal {damage} damage.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "block",
+					"amount": 7
+				},
+				{
+					"type": "damage",
+					"amount": 7
+				}
+			]
+		},
+		{
+			"id": "battle_trance",
+			"name": "Battle Trance",
+			"description": "Draw {draw} cards.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "warrior",
+			"target": "self",
+			"effects": [
+				{
+					"type": "draw",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "battle_trance_plus",
+			"name": "Battle Trance+",
+			"description": "Draw {draw} cards.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "uncommon",
+			"character": "warrior",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "draw",
+					"amount": 4
+				}
+			]
+		},
+		{
+			"id": "pommel_strike",
+			"name": "Pommel Strike",
+			"description": "Deal {damage} damage. Draw {draw} card.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 9
+				},
+				{
+					"type": "draw",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "pommel_strike_plus",
+			"name": "Pommel Strike+",
+			"description": "Deal {damage} damage. Draw {draw} cards.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 10
+				},
+				{
+					"type": "draw",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "sword_boomerang",
+			"name": "Sword Boomerang",
+			"description": "Deal {damage} damage to a random enemy {times} times.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "random_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 3,
+					"repeat": 3
+				}
+			]
+		},
+		{
+			"id": "sword_boomerang_plus",
+			"name": "Sword Boomerang+",
+			"description": "Deal {damage} damage to a random enemy {times} times.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "warrior",
+			"target": "random_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 3,
+					"repeat": 4
+				}
+			]
+		},
+		{
+			"id": "inflame",
+			"name": "Inflame",
+			"description": "Gain {strength} Strength.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "warrior",
+			"target": "self",
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "strength",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "inflame_plus",
+			"name": "Inflame+",
+			"description": "Gain {strength} Strength.",
+			"cost": 1,
+			"type": "power",
+			"rarity": "uncommon",
+			"character": "warrior",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_power",
+					"power": "strength",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "offering",
+			"name": "Offering",
+			"description": "Lose {hp_loss} HP. Gain {energy} Energy. Draw {draw} cards. Exhaust.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "rare",
+			"character": "warrior",
+			"target": "self",
+			"exhaust": true,
+			"effects": [
+				{
+					"type": "lose_hp",
+					"amount": 6
+				},
+				{
+					"type": "energy",
+					"amount": 2
+				},
+				{
+					"type": "draw",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "offering_plus",
+			"name": "Offering+",
+			"description": "Lose {hp_loss} HP. Gain {energy} Energy. Draw {draw} cards. Exhaust.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "rare",
+			"character": "warrior",
+			"target": "self",
+			"exhaust": true,
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "lose_hp",
+					"amount": 6
+				},
+				{
+					"type": "energy",
+					"amount": 2
+				},
+				{
+					"type": "draw",
+					"amount": 5
+				}
+			]
+		},
+		{
+			"id": "bludgeon",
+			"name": "Bludgeon",
+			"description": "Deal {damage} damage.",
+			"cost": 3,
+			"type": "attack",
+			"rarity": "rare",
+			"character": "warrior",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 32
+				}
+			]
+		},
+		{
+			"id": "bludgeon_plus",
+			"name": "Bludgeon+",
+			"description": "Deal {damage} damage.",
+			"cost": 3,
+			"type": "attack",
+			"rarity": "rare",
+			"character": "warrior",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 42
+				}
+			]
+		}
+	]
+}

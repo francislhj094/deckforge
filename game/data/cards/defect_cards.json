@@ -1,0 +1,423 @@
+{
+	"cards": [
+		{
+			"id": "strike_b",
+			"name": "Strike",
+			"description": "Deal {damage} damage.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "starter",
+			"character": "defect",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 6
+				}
+			]
+		},
+		{
+			"id": "strike_b_plus",
+			"name": "Strike+",
+			"description": "Deal {damage} damage.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "starter",
+			"character": "defect",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 9
+				}
+			]
+		},
+		{
+			"id": "defend_b",
+			"name": "Defend",
+			"description": "Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "starter",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "block",
+					"amount": 5
+				}
+			]
+		},
+		{
+			"id": "defend_b_plus",
+			"name": "Defend+",
+			"description": "Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "starter",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "block",
+					"amount": 8
+				}
+			]
+		},
+		{
+			"id": "zap",
+			"name": "Zap",
+			"description": "Channel 1 Lightning.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "starter",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "channel_orb",
+					"orb": "lightning",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "zap_plus",
+			"name": "Zap+",
+			"description": "Channel 1 Lightning.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "starter",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "channel_orb",
+					"orb": "lightning",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "dualcast",
+			"name": "Dualcast",
+			"description": "Evoke your next Orb twice.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "starter",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "evoke_orb",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "dualcast_plus",
+			"name": "Dualcast+",
+			"description": "Evoke your next Orb twice.",
+			"cost": 0,
+			"type": "skill",
+			"rarity": "starter",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "evoke_orb",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "ball_lightning",
+			"name": "Ball Lightning",
+			"description": "Deal {damage} damage. Channel 1 Lightning.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "defect",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 7
+				},
+				{
+					"type": "channel_orb",
+					"orb": "lightning",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "ball_lightning_plus",
+			"name": "Ball Lightning+",
+			"description": "Deal {damage} damage. Channel 1 Lightning.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "defect",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 10
+				},
+				{
+					"type": "channel_orb",
+					"orb": "lightning",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "cold_snap",
+			"name": "Cold Snap",
+			"description": "Deal {damage} damage. Channel 1 Frost.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "defect",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 6
+				},
+				{
+					"type": "channel_orb",
+					"orb": "frost",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "cold_snap_plus",
+			"name": "Cold Snap+",
+			"description": "Deal {damage} damage. Channel 1 Frost.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "defect",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 9
+				},
+				{
+					"type": "channel_orb",
+					"orb": "frost",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "charge_battery",
+			"name": "Charge Battery",
+			"description": "Gain {energy} Energy. Draw 1 card.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "gain_energy",
+					"amount": 1
+				},
+				{
+					"type": "draw",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "charge_battery_plus",
+			"name": "Charge Battery+",
+			"description": "Gain {energy} Energy. Draw 2 cards.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "gain_energy",
+					"amount": 1
+				},
+				{
+					"type": "draw",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "coolheaded",
+			"name": "Coolheaded",
+			"description": "Channel 1 Frost. Draw 1 card.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "channel_orb",
+					"orb": "frost",
+					"amount": 1
+				},
+				{
+					"type": "draw",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "coolheaded_plus",
+			"name": "Coolheaded+",
+			"description": "Channel 1 Frost. Draw 2 cards.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "channel_orb",
+					"orb": "frost",
+					"amount": 1
+				},
+				{
+					"type": "draw",
+					"amount": 2
+				}
+			]
+		},
+		{
+			"id": "leap",
+			"name": "Leap",
+			"description": "Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "block",
+					"amount": 9
+				}
+			]
+		},
+		{
+			"id": "leap_plus",
+			"name": "Leap+",
+			"description": "Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "block",
+					"amount": 12
+				}
+			]
+		},
+		{
+			"id": "streamline",
+			"name": "Streamline",
+			"description": "Deal {damage} damage. Costs 1 less Energy for the rest of combat.",
+			"cost": 2,
+			"type": "attack",
+			"rarity": "common",
+			"character": "defect",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 15
+				},
+				{
+					"type": "cost_reduction_permanent",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "streamline_plus",
+			"name": "Streamline+",
+			"description": "Deal {damage} damage. Costs 1 less Energy for the rest of combat.",
+			"cost": 2,
+			"type": "attack",
+			"rarity": "common",
+			"character": "defect",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 20
+				},
+				{
+					"type": "cost_reduction_permanent",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "compile_driver",
+			"name": "Compile Driver",
+			"description": "Draw 1 card. Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "defect",
+			"target": "self",
+			"effects": [
+				{
+					"type": "draw",
+					"amount": 1
+				},
+				{
+					"type": "block",
+					"amount": 7
+				}
+			]
+		},
+		{
+			"id": "compile_driver_plus",
+			"name": "Compile Driver+",
+			"description": "Draw 2 cards. Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "defect",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "draw",
+					"amount": 2
+				},
+				{
+					"type": "block",
+					"amount": 7
+				}
+			]
+		}
+	]
+}

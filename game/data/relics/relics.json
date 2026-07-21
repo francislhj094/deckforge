@@ -1,0 +1,117 @@
+{
+	"relics": [
+		{
+			"id": "burning_blood",
+			"name": "Burning Blood",
+			"description": "At the end of combat, heal 6 HP.",
+			"rarity": "starter",
+			"character": "warrior",
+			"effect_type": "end_combat",
+			"effect_value": 6
+		},
+		{
+			"id": "anchor",
+			"name": "Anchor",
+			"description": "Start each combat with 10 Block.",
+			"rarity": "common",
+			"character": "neutral",
+			"effect_type": "start_combat",
+			"effect_value": 10
+		},
+		{
+			"id": "bag_of_preparation",
+			"name": "Bag of Preparation",
+			"description": "Draw 2 additional cards at the start of your first turn.",
+			"rarity": "common",
+			"character": "neutral",
+			"effect_type": "first_turn",
+			"effect_value": 2
+		},
+		{
+			"id": "blood_vial",
+			"name": "Blood Vial",
+			"description": "At the start of each combat, heal 2 HP.",
+			"rarity": "common",
+			"character": "neutral",
+			"effect_type": "start_combat",
+			"effect_value": 2
+		},
+		{
+			"id": "bronze_scales",
+			"name": "Bronze Scales",
+			"description": "Whenever you lose HP, deal 3 damage to the attacker.",
+			"rarity": "uncommon",
+			"character": "neutral",
+			"effect_type": "on_hit",
+			"effect_value": 3
+		},
+		{
+			"id": "happy_flower",
+			"name": "Happy Flower",
+			"description": "Every 3 turns, gain 1 Energy.",
+			"rarity": "uncommon",
+			"character": "neutral",
+			"effect_type": "turn_interval",
+			"effect_value": 1,
+			"interval": 3
+		},
+		{
+			"id": "lantern",
+			"name": "Lantern",
+			"description": "Gain 1 Energy on your first turn.",
+			"rarity": "common",
+			"character": "neutral",
+			"effect_type": "first_turn_energy",
+			"effect_value": 1
+		},
+		{
+			"id": "meal_ticket",
+			"name": "Meal Ticket",
+			"description": "Whenever you enter a shop, heal 15 HP.",
+			"rarity": "uncommon",
+			"character": "neutral",
+			"effect_type": "enter_shop",
+			"effect_value": 15
+		},
+		{
+			"id": "oddly_smooth_stone",
+			"name": "Oddly Smooth Stone",
+			"description": "Start each combat with 1 Dexterity.",
+			"rarity": "uncommon",
+			"character": "neutral",
+			"effect_type": "start_combat_status",
+			"status": "dexterity",
+			"effect_value": 1
+		},
+		{
+			"id": "red_skull",
+			"name": "Red Skull",
+			"description": "While your HP is at or below 50%, you have 3 additional Strength.",
+			"rarity": "common",
+			"character": "neutral",
+			"effect_type": "conditional_strength",
+			"effect_value": 3,
+			"condition": "hp_below_50"
+		},
+		{
+			"id": "vajra",
+			"name": "Vajra",
+			"description": "At the start of each combat, gain 1 Strength.",
+			"rarity": "common",
+			"character": "neutral",
+			"effect_type": "start_combat_status",
+			"status": "strength",
+			"effect_value": 1
+		},
+		{
+			"id": "war_paint",
+			"name": "War Paint",
+			"description": "Upon pick up, upgrade 2 random Strike cards.",
+			"rarity": "common",
+			"character": "neutral",
+			"effect_type": "on_pickup",
+			"effect_value": 2,
+			"target": "strike"
+		}
+	]
+}

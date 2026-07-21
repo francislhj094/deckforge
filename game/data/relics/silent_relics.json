@@ -1,0 +1,97 @@
+{
+	"relics": [
+		{
+			"id": "ring_of_snake",
+			"name": "Ring of the Snake",
+			"description": "At the start of each combat, draw 2 additional cards.",
+			"rarity": "starter",
+			"character": "silent",
+			"effect_type": "start_combat_draw",
+			"effect_value": 2
+		},
+		{
+			"id": "ninja_scroll",
+			"name": "Ninja Scroll",
+			"description": "Start each combat with 3 Shivs in hand.",
+			"rarity": "common",
+			"character": "silent",
+			"effect_type": "start_combat_shivs",
+			"effect_value": 3
+		},
+		{
+			"id": "kunai",
+			"name": "Kunai",
+			"description": "Every time you play 3 Attacks in a single turn, gain 1 Dexterity.",
+			"rarity": "uncommon",
+			"character": "silent",
+			"effect_type": "attack_count_dexterity",
+			"effect_value": 1,
+			"threshold": 3
+		},
+		{
+			"id": "shuriken",
+			"name": "Shuriken",
+			"description": "Every time you play 3 Attacks in a single turn, gain 1 Strength.",
+			"rarity": "uncommon",
+			"character": "silent",
+			"effect_type": "attack_count_strength",
+			"effect_value": 1,
+			"threshold": 3
+		},
+		{
+			"id": "snecko_skull",
+			"name": "Snecko Skull",
+			"description": "Whenever you apply Poison, apply an additional 1 Poison.",
+			"rarity": "uncommon",
+			"character": "silent",
+			"effect_type": "poison_amplify",
+			"effect_value": 1
+		},
+		{
+			"id": "toxic_egg",
+			"name": "Toxic Egg",
+			"description": "Upgraded all Strike and Defend cards.",
+			"rarity": "common",
+			"character": "silent",
+			"effect_type": "upgrade_starter_cards",
+			"effect_value": 1
+		},
+		{
+			"id": "oddly_smooth_stone_s",
+			"name": "Oddly Smooth Stone",
+			"description": "Start each combat with 1 Dexterity.",
+			"rarity": "uncommon",
+			"character": "silent",
+			"effect_type": "start_combat_dexterity",
+			"effect_value": 1
+		},
+		{
+			"id": "letter_opener",
+			"name": "Letter Opener",
+			"description": "Every time you play 3 Skills in a single turn, deal 5 damage to ALL enemies.",
+			"rarity": "uncommon",
+			"character": "silent",
+			"effect_type": "skill_count_damage",
+			"effect_value": 5,
+			"threshold": 3
+		},
+		{
+			"id": "tingsha",
+			"name": "Tingsha",
+			"description": "Whenever you discard a card during your turn, deal 3 damage to a random enemy.",
+			"rarity": "uncommon",
+			"character": "silent",
+			"effect_type": "discard_damage",
+			"effect_value": 3
+		},
+		{
+			"id": "wrist_blade",
+			"name": "Wrist Blade",
+			"description": "Attacks that cost 0 deal 4 additional damage.",
+			"rarity": "common",
+			"character": "silent",
+			"effect_type": "zero_cost_attack_bonus",
+			"effect_value": 4
+		}
+	]
+}

@@ -1,0 +1,423 @@
+{
+	"cards": [
+		{
+			"id": "strike_g",
+			"name": "Strike",
+			"description": "Deal {damage} damage.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "starter",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 6
+				}
+			]
+		},
+		{
+			"id": "strike_g_plus",
+			"name": "Strike+",
+			"description": "Deal {damage} damage.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "starter",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 9
+				}
+			]
+		},
+		{
+			"id": "defend_g",
+			"name": "Defend",
+			"description": "Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "starter",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "block",
+					"amount": 5
+				}
+			]
+		},
+		{
+			"id": "defend_g_plus",
+			"name": "Defend+",
+			"description": "Gain {block} Block.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "starter",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "block",
+					"amount": 8
+				}
+			]
+		},
+		{
+			"id": "survivor",
+			"name": "Survivor",
+			"description": "Gain {block} Block. Discard 1 card.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "starter",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "block",
+					"amount": 8
+				},
+				{
+					"type": "discard",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "survivor_plus",
+			"name": "Survivor+",
+			"description": "Gain {block} Block. Discard 1 card.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "starter",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "block",
+					"amount": 11
+				},
+				{
+					"type": "discard",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "neutralize",
+			"name": "Neutralize",
+			"description": "Deal {damage} damage. Apply {weak} Weak.",
+			"cost": 0,
+			"type": "attack",
+			"rarity": "starter",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 3
+				},
+				{
+					"type": "apply_status",
+					"status": "weak",
+					"amount": 1,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "neutralize_plus",
+			"name": "Neutralize+",
+			"description": "Deal {damage} damage. Apply {weak} Weak.",
+			"cost": 0,
+			"type": "attack",
+			"rarity": "starter",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 4
+				},
+				{
+					"type": "apply_status",
+					"status": "weak",
+					"amount": 2,
+					"target": "enemy"
+				}
+			]
+		},
+		{
+			"id": "deadly_poison",
+			"name": "Deadly Poison",
+			"description": "Apply {poison} Poison.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "apply_poison",
+					"amount": 5
+				}
+			]
+		},
+		{
+			"id": "deadly_poison_plus",
+			"name": "Deadly Poison+",
+			"description": "Apply {poison} Poison.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "apply_poison",
+					"amount": 7
+				}
+			]
+		},
+		{
+			"id": "blade_dance",
+			"name": "Blade Dance",
+			"description": "Add 3 Shivs to your hand.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "add_shivs",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "blade_dance_plus",
+			"name": "Blade Dance+",
+			"description": "Add 4 Shivs to your hand.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "add_shivs",
+					"amount": 4
+				}
+			]
+		},
+		{
+			"id": "backstab",
+			"name": "Backstab",
+			"description": "Deal {damage} damage. Innate.",
+			"cost": 0,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"innate": true,
+			"exhaust": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 11
+				}
+			]
+		},
+		{
+			"id": "backstab_plus",
+			"name": "Backstab+",
+			"description": "Deal {damage} damage. Innate.",
+			"cost": 0,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"innate": true,
+			"exhaust": true,
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 15
+				}
+			]
+		},
+		{
+			"id": "poisoned_stab",
+			"name": "Poisoned Stab",
+			"description": "Deal {damage} damage. Apply {poison} Poison.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 6
+				},
+				{
+					"type": "apply_poison",
+					"amount": 3
+				}
+			]
+		},
+		{
+			"id": "poisoned_stab_plus",
+			"name": "Poisoned Stab+",
+			"description": "Deal {damage} damage. Apply {poison} Poison.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 8
+				},
+				{
+					"type": "apply_poison",
+					"amount": 4
+				}
+			]
+		},
+		{
+			"id": "quick_slash",
+			"name": "Quick Slash",
+			"description": "Deal {damage} damage. Draw 1 card.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 8
+				},
+				{
+					"type": "draw",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "quick_slash_plus",
+			"name": "Quick Slash+",
+			"description": "Deal {damage} damage. Draw 1 card.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "uncommon",
+			"character": "silent",
+			"target": "single_enemy",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 12
+				},
+				{
+					"type": "draw",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "acrobatics",
+			"name": "Acrobatics",
+			"description": "Draw 3 cards. Discard 1 card.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "self",
+			"effects": [
+				{
+					"type": "draw",
+					"amount": 3
+				},
+				{
+					"type": "discard",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "acrobatics_plus",
+			"name": "Acrobatics+",
+			"description": "Draw 4 cards. Discard 1 card.",
+			"cost": 1,
+			"type": "skill",
+			"rarity": "common",
+			"character": "silent",
+			"target": "self",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "draw",
+					"amount": 4
+				},
+				{
+					"type": "discard",
+					"amount": 1
+				}
+			]
+		},
+		{
+			"id": "dagger_spray",
+			"name": "Dagger Spray",
+			"description": "Deal {damage} damage to ALL enemies twice.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "silent",
+			"target": "all_enemies",
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 4
+				},
+				{
+					"type": "damage",
+					"amount": 4
+				}
+			]
+		},
+		{
+			"id": "dagger_spray_plus",
+			"name": "Dagger Spray+",
+			"description": "Deal {damage} damage to ALL enemies twice.",
+			"cost": 1,
+			"type": "attack",
+			"rarity": "common",
+			"character": "silent",
+			"target": "all_enemies",
+			"upgraded": true,
+			"effects": [
+				{
+					"type": "damage",
+					"amount": 6
+				},
+				{
+					"type": "damage",
+					"amount": 6
+				}
+			]
+		}
+	]
+}

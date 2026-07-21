@@ -1,0 +1,134 @@
+{
+	"enemies": [
+		{
+			"id": "gremlin_leader",
+			"name": "Gremlin Leader",
+			"hp": 148,
+			"max_hp": 148,
+			"patterns": [
+				{
+					"name": "Stab",
+					"type": "attack",
+					"damage": 6,
+					"times": 3,
+					"weight": 3
+				},
+				{
+					"name": "Rally",
+					"type": "buff_all_enemies",
+					"buff": "strength",
+					"amount": 3,
+					"weight": 2
+				},
+				{
+					"name": "Encourage",
+					"type": "block",
+					"block": 10,
+					"weight": 2
+				}
+			],
+			"act": 2,
+			"type": "elite",
+			"description": "The cunning leader of a gremlin warband."
+		},
+		{
+			"id": "slavers_red",
+			"name": "Slaver (Red)",
+			"hp": 50,
+			"max_hp": 50,
+			"patterns": [
+				{
+					"name": "Stab",
+					"type": "attack",
+					"damage": 13,
+					"weight": 3
+				},
+				{
+					"name": "Rake",
+					"type": "attack",
+					"damage": 7,
+					"times": 2,
+					"debuff": "weak",
+					"amount": 1,
+					"weight": 2
+				},
+				{
+					"name": "Entangle",
+					"type": "debuff",
+					"debuff": "entangled",
+					"amount": 1,
+					"weight": 2
+				}
+			],
+			"act": 2,
+			"type": "elite",
+			"companion": "slavers_blue",
+			"description": "One half of a deadly slaver duo."
+		},
+		{
+			"id": "slavers_blue",
+			"name": "Slaver (Blue)",
+			"hp": 50,
+			"max_hp": 50,
+			"patterns": [
+				{
+					"name": "Stab",
+					"type": "attack",
+					"damage": 13,
+					"weight": 3
+				},
+				{
+					"name": "Rake",
+					"type": "attack",
+					"damage": 7,
+					"times": 2,
+					"debuff": "vulnerable",
+					"amount": 1,
+					"weight": 2
+				},
+				{
+					"name": "Entangle",
+					"type": "debuff",
+					"debuff": "entangled",
+					"amount": 1,
+					"weight": 2
+				}
+			],
+			"act": 2,
+			"type": "elite",
+			"companion": "slavers_red",
+			"description": "One half of a deadly slaver duo."
+		},
+		{
+			"id": "book_of_stabbing_elite",
+			"name": "Book of Stabbing (Elite)",
+			"hp": 160,
+			"max_hp": 160,
+			"patterns": [
+				{
+					"name": "Single Stab",
+					"type": "attack",
+					"damage": 6,
+					"weight": 2
+				},
+				{
+					"name": "Multi-Stab",
+					"type": "multi_attack",
+					"damage": 5,
+					"times": 4,
+					"weight": 3
+				},
+				{
+					"name": "Page Turn",
+					"type": "buff",
+					"buff": "strength",
+					"amount": 2,
+					"weight": 1
+				}
+			],
+			"act": 2,
+			"type": "elite",
+			"description": "A massive, malevolent tome with devastating attacks."
+		}
+	]
+}
